@@ -30,17 +30,5 @@ ShowToc: false
         <li><a href="/release-banner-case/">Баннер о релизе</a></li>
       </ul>
     </li>
-    <li>
-      <h3>Информационные материалы</h3>
-      <ul>
-        <li><a href="/musoroprovod-notice-case/">Объявление у мусоропровода: как превратить запрет в понятную инструкцию</a></li>
-      </ul>
-    </li>
-    <li>
-      <h3>Интерактивные прототипы</h3>
-      <ul>
-        <li><a href="/pastvu-kontiki-integration/">Интеграция PastVu и Kontiki Maps: карта домов и исторических материалов</a></li>
-      </ul>
-    </li>
   </ul>
 </section>

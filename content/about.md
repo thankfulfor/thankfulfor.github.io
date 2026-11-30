@@ -46,8 +46,8 @@ hideMeta: true
   <h2>Избранные работы</h2>
   <ul class="about-section__works">
     <li>
-      <a href="/pastvu-api-documentation-case/">Документация API PastVu</a> —
-      пять принятых PR, контрактный аудит публичных методов и AsyncAPI для внутреннего Socket.IO.
+      <a href="/pastvu-api-documentation-case/">API PastVu</a> —
+      шесть принятых PR, контрактный аудит, исследование внешних интеграций и AsyncAPI для внутреннего Socket.IO.
     </li>
     <li>
       <a href="/pastvu-kontiki-integration-case/">PastVu × Kontiki Maps</a> —

@@ -8,9 +8,11 @@ ShowToc: false
   <ul>
     <li><a href="/about/">Обо мне</a></li>
     <li>
-      <h3>Документация для разработчиков</h3>
+      <h3>API PastVu</h3>
       <ul>
-        <li><a href="/pastvu-api-documentation-case/">Документация API PastVu: публичный REST API и внутренний Socket.IO</a></li>
+        <li><a href="/pastvu-api-documentation-case/">Документация и контрактный аудит</a></li>
+        <li><a href="/pastvu-api-documentation-case/#интеграции-на-базе-api">Интеграции на базе API</a></li>
+        <li><a href="/pastvu-api-documentation-case/#работа-в-паре-с-ai-агентом">Работа в паре с AI-агентом</a></li>
       </ul>
     </li>
     <li>
